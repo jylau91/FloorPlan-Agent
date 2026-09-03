@@ -1,0 +1,7 @@
+{
+  "mcpServers": {
+    "strava": {
+      "url": "https://mcp.strava.com/mcp"
+    }
+  }
+}
